@@ -1,0 +1,4 @@
+pane-border-format #[fg=#7641f1,bg=default]█#[fg=#192a4d,bg=#7641f1]#{pane_index}#[fg=#7641f1,bg=#192a4d]█ #[fg=#7641f1,bg=#192a4d]#{b:pane_current_path}#[fg=#192a4d,bg=default]█
+pane-border-format #[fg=#192a4d,bg=default]█#[fg=#7641f1,bg=#192a4d]#{b:pane_current_path} #[fg=#7641f1,bg=#192a4d]█#[fg=#192a4d,bg=#7641f1]#{pane_index}#[fg=#7641f1,bg=default]█
+pane-border-format #[fg=#7641f1,bg=default]█#[fg=#192a4d,bg=#7641f1]#{pane_index}#[fg=#7641f1,bg=#192a4d]█ #[fg=#192a4d,bg=#7641f1]#{b:pane_current_path}#[fg=#7641f1,bg=default]█
+pane-border-format #[fg=#192a4d,bg=default]█#[fg=#cfdcfc,bg=#192a4d]#{pane_index}#[fg=#cfdcfc,bg=#192a4d]█ #[fg=#cfdcfc,bg=#192a4d]#{b:pane_current_path}#[fg=#192a4d,bg=default]█

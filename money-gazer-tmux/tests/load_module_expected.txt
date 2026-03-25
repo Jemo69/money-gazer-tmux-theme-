@@ -1,0 +1,2 @@
+
+E:@money_gazer_status_load #[fg=#0f4ff0]#[fg=#060b13,bg=#0f4ff0]󰊚 #[fg=#cfdcfc,bg=#192a4d]#(uptime | awk '{split(substr($0, index($0, "load")), a, ":"); print a[2]}')#[fg=#192a4d]

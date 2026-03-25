@@ -1,0 +1,1 @@
+E:@money_gazer_status_cpu #[fg=#fdc468]#[fg=#060b13,bg=#fdc468] #[fg=#{cpu_fg_color},bg=#{cpu_bg_color}] #{cpu_percentage}#[fg=#{cpu_bg_color}]

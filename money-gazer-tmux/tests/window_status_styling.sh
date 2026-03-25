@@ -1,0 +1,38 @@
+#!/usr/bin/env bash
+
+# Unsets (removes) any styling options that will contaminate
+# subsequent test runs.
+function reset() {
+  tmux set -gu @money_gazer_window_current_left_separator
+  tmux set -gu @money_gazer_window_current_middle_separator
+  tmux set -gu @money_gazer_window_current_right_separator
+  tmux set -gu @money_gazer_window_status_style
+}
+
+script_dir=$(cd "$(dirname "${BASH_SOURCE[0]}")" &>/dev/null && pwd -P)
+# shellcheck disable=SC1091
+source "${script_dir}/helpers.sh"
+
+tmux source "${script_dir}/../money_gazer_options.conf"
+tmux source "${script_dir}/../money_gazer.conf"
+
+print_option window-status-format
+print_option window-status-current-format
+
+# Test the rounded style
+reset
+tmux set -g @money_gazer_window_status_style "rounded"
+tmux source "${script_dir}/../money_gazer_options.conf"
+tmux source "${script_dir}/../money_gazer.conf"
+
+print_option window-status-format
+print_option window-status-current-format
+
+# Test the basic style with the number on the right
+reset
+tmux set -g @money_gazer_window_number_position "right"
+tmux source "${script_dir}/../money_gazer_options.conf"
+tmux source "${script_dir}/../money_gazer.conf"
+
+print_option window-status-format
+print_option window-status-current-format

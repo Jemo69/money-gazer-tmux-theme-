@@ -1,0 +1,1 @@
+@money_gazer_status_battery #[fg=#3f72f3]#[fg=#060b13,bg=#3f72f3]#{l:#{battery_icon}} #[fg=#cfdcfc,bg=#192a4d]#{E:@money_gazer_battery_text}#[fg=#192a4d]
